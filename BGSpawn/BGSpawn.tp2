@@ -498,7 +498,7 @@ BEGIN @1101 DESIGNATED 1000 LABEL "BGSpawn-Main"
         shawol01  =>   zg#sshwo    // Shade Wolf
         shawol02  =>   zg#sshgw    // Greater Shade Wolf
         sickrat   =>   zg#sdrat    // Diseased Rat
-        sirine    =>   zg#ssiri    // Sirine (BG1 monster, cloned to prevent interfering with mods expanding Sil)
+        sirine01  =>   zg#ssiri    // Sirine (BG2 monster, cloned to prevent interfering from Sil)
         skelwa    =>   zg#sskw1    // Skeleton Warrior (explicitly BG2 variant!)
         skelwa03  =>   zg#sskw3    // Skeleton Warrior (explicitly BG2 variant!)
         trolde01  =>   zg#strde    // Desert Troll
